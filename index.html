@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D4S FZE Fuel Supply | Diesel, Lubricants, Grease & Petrochemicals UAE</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <meta name="description" content="D4S FZE is a trusted fuel supplier in Ras Al Khaimah Free Zone, offering diesel supply, lubricants, grease and petrochemicals across the UAE." />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      line-height: 1.6;
+      background: #ffffff;
+    }
+    a { text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: min(1200px, 92%);
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      background: #0b1f3a;
+      color: #fff;
+      font-size: 14px;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    .top-bar a {
+      color: #ffd24d;
+      font-weight: 700;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: 800;
+      color: #0b2d5c;
+      letter-spacing: 0.5px;
+    }
+
+    .logo span { color: #eab308; }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: #0f6db6;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #facc15;
+      color: #0b1f3a;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(250, 204, 21, 0.35);
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: #eab308;
+    }
+
+    .btn-outline {
+      display: inline-block;
+      border: 2px solid #ffffff;
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-weight: 700;
+      margin-left: 10px;
+    }
+
+    .hero {
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(rgba(6, 24, 50, 0.78), rgba(6, 24, 50, 0.82)),
+        url('https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+      color: #fff;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 50px;
+      align-items: center;
+      padding: 80px 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4.6rem);
+      line-height: 1.1;
+      margin-bottom: 20px;
+      font-weight: 800;
+    }
+
+    .hero .subtitle {
+      color: #facc15;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 28px;
+      max-width: 650px;
+      color: rgba(255,255,255,0.92);
+    }
+
+    .stats-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 20px;
+      padding: 35px;
+      backdrop-filter: blur(8px);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .stat {
+      background: rgba(255,255,255,0.06);
+      border-radius: 14px;
+      padding: 22px;
+      text-align: center;
+    }
+
+    .stat h3 {
+      font-size: 30px;
+      color: #facc15;
+      margin-bottom: 6px;
+    }
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-header h2 {
+      font-size: 40px;
+      color: #0b2d5c;
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: #64748b;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .about img {
+      border-radius: 24px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+    }
+
+    .about-card {
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+    }
+
+    .features {
+      margin-top: 24px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .features div::before {
+      content: '✔';
+      color: #16a34a;
+      margin-right: 10px;
+      font-weight: bold;
+    }
+
+    .services-grid,
+    .industries-grid,
+    .why-grid,
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 28px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 35px 28px;
+      border-radius: 20px;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.07);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+    }
+
+    .icon {
+      font-size: 44px;
+      margin-bottom: 16px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-grid img:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+    }
+
+    .card h3 {
+      color: #0b2d5c;
+      margin-bottom: 10px;
+    }
+
+    .banner {
+      background: linear-gradient(135deg, #0b2d5c, #0f6db6);
+      color: #fff;
+      text-align: center;
+      border-radius: 28px;
+      padding: 60px 40px;
+    }
+
+    .banner h2 {
+      font-size: 42px;
+      margin-bottom: 14px;
+    }
+
+    .contact {
+      background: #0b1f3a;
+      color: #fff;
+    }
+
+    .contact-box {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 50px 40px;
+      border-radius: 24px;
+    }
+
+    .phone {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      color: #facc15;
+      margin: 18px 0;
+    }
+
+    footer {
+      background: #071426;
+      color: #94a3b8;
+      text-align: center;
+      padding: 24px 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about {
+        grid-template-columns: 1fr;
+      }
+
+      .btn-outline {
+        margin-left: 0;
+        margin-top: 10px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      nav {
+        justify-content: center;
+      }
+
+      .nav-links {
+        justify-content: center;
+      }
+
+      .section-header h2 {
+        font-size: 30px;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    24/7 Fuel Supply Across UAE | Call <a href="tel:+971505016629">+971 50 5016 629</a>
+  </div>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo" style="display:flex; align-items:center; gap:12px;">
+          <img src="https://d4sfzefuel.com/images/logo.png" style="height:90px; width:auto;">
+          
+        </div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#services">Products</a>
+          <a href="#industries">Industries</a>
+          <a href="#why-us">Why Us</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="subtitle">Reliable Fuel Supply Company in UAE</div>
+          <h1>Bulk Diesel Delivery & On-Site Refuelling Solutions</h1>
+          <p>
+            D4S FZE is a trusted fuel trading company based in Ras Al Khaimah Free Zone,
+            supplying diesel, lubricants, grease, and petrochemicals to construction,
+            transport, marine, and industrial sectors across the UAE.
+          </p>
+          <a href="#contact" class="btn">Get a Quote</a>
+          <a href="https://wa.me/971505016629" target="_blank" class="btn-outline">WhatsApp Us</a>
+        </div>
+
+        <div class="stats-card">
+          <div class="stats-grid">
+            <div class="stat">
+              <h3>24/7</h3>
+              <p>On-Time Delivery</p>
+            </div>
+            <div class="stat">
+              <h3>UAE</h3>
+              <p>Nationwide Coverage</p>
+            </div>
+            <div class="stat">
+              <h3>Bulk</h3>
+              <p>Any Quantity</p>
+            </div>
+            <div class="stat">
+              <h3>Top</h3>
+              <p>Quality Products</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about">
+        <img src="https://d4sfzefuel.com/images/d4s filling.png" alt="Diesel tanker filling fuel on site">
+        <div class="about-card">
+          <h2 style="font-size: 38px; color: #0b2d5c; margin-bottom: 18px;">About D4S FZE</h2>
+          <p>
+            D4S FZE is one of the reputed companies in the field of fuel trading services,
+            offering wholesale and retail fuel solutions to a wide range of industries across the UAE.
+          </p>
+          <div class="features">
+            <div>Premium quality diesel supply</div>
+            <div>Lubricants, grease and petrochemicals</div>
+            <div>Competitive and transparent pricing</div>
+            <div>Fast and reliable delivery</div>
+            <div>Complete customer support</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Products</h2>
+        <p>Complete energy and industrial supply solutions tailored to your business needs.</p>
+      </div>
+      <div class="services-grid">
+        <div class="card"><div class="icon">⛽</div><h3>Diesel Supply</h3><p>Bulk diesel delivery and on-site refuelling services across the UAE.</p></div>
+        <div class="card"><div class="icon">🛢️</div><h3>Lubricants</h3><p>Premium automotive and industrial lubricants from trusted brands.</p></div>
+        <div class="card"><div class="icon">⚙️</div><h3>Grease</h3><p>Heavy-duty grease products for machinery and equipment.</p></div>
+        <div class="card"><div class="icon">🧪</div><h3>Petrochemicals</h3><p>Reliable supply for manufacturing and industrial applications.</p></div>
+        </div>
+    </div>
+  </section>
+
+  <section id="industries" style="background:#f8fafc;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Industries We Serve</h2>
+        <p>Fueling productivity across major sectors throughout the UAE.</p>
+      </div>
+      <div class="industries-grid">
+        <div class="card"><h3>Construction</h3></div>
+        <div class="card"><h3>Marine</h3></div>
+        <div class="card"><h3>Fleet & Transport</h3></div>
+        <div class="card"><h3>Manufacturing</h3></div>
+        <div class="card"><h3>Power Generation</h3></div>
+        <div class="card"><h3>Equipment Rental</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose D4S FZE</h2>
+        <p>Dependable service, quality assurance, and flexible supply solutions.</p>
+      </div>
+      <div class="why-grid">
+        <div class="card"><h3>Quality Assurance</h3><p>Best quality products backed by strict standards and controls.</p></div>
+        <div class="card"><h3>Customized Services</h3><p>Supply solutions designed around your site and operational needs.</p></div>
+        <div class="card"><h3>Secure Supply</h3><p>Capable of handling any volume with dependable logistics support.</p></div>
+        <div class="card"><h3>24/7 Support</h3><p>Round-the-clock assistance and prompt delivery scheduling.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" style="background:#f8fafc;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Fuel Supply Gallery</h2>
+        <p>Images of diesel delivery, tanker refueling, and fuel supply operations.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80" alt="Fuel tanker delivering diesel">
+        <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1200&q=80" alt="Industrial fuel storage tanks">
+        <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=80" alt="Fuel truck and diesel supply">
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1200&q=80" alt="Petrochemical industrial facility">
+        <img src="https://d4sfzefuel.com/images/d4s fuel.png" alt="Construction equipment refueling">
+        <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=1200&q=80" alt="Diesel tanker truck in UAE">
+        <img src="https://d4sfzefuel.com/images/d4s fuel.png" alt="Construction equipment refueling">
+        <img src="https://d4sfzefuel.com/images/d4s fuel.png" alt="Construction equipment refueling">
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="banner">
+        <h2>Direct to Your Site</h2>
+        <p>Whether your requirement is small or large, we deliver the right fuel solutions on time.</p>
+        <br>
+        <a href="#contact" class="btn">Request a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 style="color:#fff;">Contact Us</h2>
+        <p style="color: rgba(255,255,255,0.75);">Get in touch for quotations, bulk orders and delivery schedules.</p>
+      </div>
+      <div class="contact-box">
+        <div class="phone">+971 50 5016 629</div>
+        <p>Ras Al Khaimah Free Zone, United Arab Emirates</p>
+        <br>
+        <a href="tel:+971505016629" class="btn">Call Now</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © 2026 D4S FZE Fuel Supply. All Rights Reserved.
+    </div>
+  </footer>
+</body>
+</html>
